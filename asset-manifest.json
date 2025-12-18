@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/bhaskar-portfolio/static/css/main.b2f0cc03.css",
+    "main.js": "/bhaskar-portfolio/static/js/main.fe3a3453.js",
+    "static/media/profile.jpg": "/bhaskar-portfolio/static/media/profile.7bc662e3a5f6f0980a69.jpg",
+    "static/media/Library.jpg": "/bhaskar-portfolio/static/media/Library.6bae15823c0c119aeee2.jpg",
+    "static/media/Bank.jpg": "/bhaskar-portfolio/static/media/Bank.a573eeb19ffdf8c5687c.jpg",
+    "index.html": "/bhaskar-portfolio/index.html",
+    "main.b2f0cc03.css.map": "/bhaskar-portfolio/static/css/main.b2f0cc03.css.map",
+    "main.fe3a3453.js.map": "/bhaskar-portfolio/static/js/main.fe3a3453.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b2f0cc03.css",
+    "static/js/main.fe3a3453.js"
+  ]
+}
